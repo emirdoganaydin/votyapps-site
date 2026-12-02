@@ -156,3 +156,6 @@ body.v2 { background: #ffffff; color: #0b1b45; }
 /* Mangala oyun logosu (görsel) */
 .hero-copy h1.game-logo { margin: 0 0 14px; line-height: 0; }
 .hero-copy h1.game-logo img { width: min(440px, 82vw); height: auto; filter: drop-shadow(0 12px 24px rgba(0,0,0,.45)); }
+
+.soon a.pill { text-decoration: none; }
+.soon a.pill:hover { background: #fff; }
