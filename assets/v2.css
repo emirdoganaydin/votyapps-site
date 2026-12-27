@@ -159,3 +159,11 @@ body.v2 { background: #ffffff; color: #0b1b45; }
 
 .soon a.pill { text-decoration: none; }
 .soon a.pill:hover { background: #fff; }
+
+/* Üç oyunlu kart düzeni */
+@media (min-width: 1000px) {
+  .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tiles.three .tile { display: flex; flex-direction: column; }
+  .tiles.three .tile-body { flex: 1; grid-template-columns: 60px minmax(0, 1fr); align-content: start; }
+  .tiles.three .tag { grid-column: 1 / -1; justify-self: start; }
+}
