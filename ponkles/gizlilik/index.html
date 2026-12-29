@@ -46,7 +46,11 @@
     <tr><td>Game Center kimliğinden üretilen hesap numarası, oyundaki adın, karakterin, dilin, ligin, haftalık puanların ve turnuva sonuçların</td><td>Google Firebase Authentication ve Cloudflare’deki sunucumuz. Yalnızca Game Center’a girdiysen</td><td>Lig, turnuva ve mesajlar</td></tr>
     <tr><td>Üyeliğinin geçerli olup olmadığı ve Apple’ın verdiği işlem numarası</td><td>Cloudflare’deki sunucumuz</td><td>Üyelere özel özellikleri açmak</td></tr>
     <tr><td>Yazdığın mesajlar, engellediğin oyuncular ve şikâyetler</td><td>Cloudflare’deki sunucumuz</td><td>Mesajlaşma ve oyuncu güvenliği</td></tr>
-    <tr><td>Bildirim adresi ve bildirim tercihlerin</td><td>Cloudflare’deki sunucumuz, Firebase Cloud Messaging ve Apple. Yalnızca izin verdiysen</td><td>Turnuva ve mesaj bildirimleri</td></tr>
+    <tr><td>Avatarın, Padel Club üyesi olup olmadığın, takip ettiklerin ve takipçilerin, gönderdiğin enerji hediyeleri</td><td>Cloudflare’deki sunucumuz. Yalnızca Game Center’a girdiysen</td><td>Profil ve arkadaşlar</td></tr>
+    <tr><td>Game Center oyuncu kimliğinin ve izin verirsen Game Center arkadaşlarının kimliklerinin geri çevrilemeyecek özeti</td><td>Kendi özetin Cloudflare’deki sunucumuzda saklanır; arkadaşlarınınki yalnızca karşılaştırılır, saklanmaz</td><td>Oyundaki arkadaşlarını önermek</td></tr>
+    <tr><td>Telefon rehberin (isim ve numara)</td><td>Yalnızca telefonunda ve sen izin verirsen okunur. Bize gönderilmez</td><td>Arkadaşına davet mesajı hazırlamak</td></tr>
+    <tr><td>Saat dilimin ve son oynadığın zaman</td><td>Cloudflare’deki sunucumuz</td><td>Hatırlatmaları gündüz göndermek, gece rahatsız etmemek</td></tr>
+    <tr><td>Bildirim adresi ve bildirim tercihlerin</td><td>Cloudflare’deki sunucumuz, Firebase Cloud Messaging ve Apple. Yalnızca izin verdiysen</td><td>Turnuva, mesaj, arkadaş ve oyuna davet bildirimleri. Ayarlar’dan ayrı ayrı kapatabilirsin</td></tr>
     <tr><td>IP adresi, cihaz bilgisi, cihaz tanımlayıcısı ve reklamla etkileşimin</td><td>Google AdMob</td><td>Reklam göstermek, ölçmek ve sahteciliği önlemek</td></tr>
     <tr><td>Oyun içi olaylar (ör. “maç bitti”), oturum süresi, cihaz modeli, iOS sürümü, ülke ve rastgele bir kimlik</td><td>Google Firebase Analytics. Yalnızca istatistik paylaşımı açıksa</td><td>Oyunu geliştirmek</td></tr>
     <tr><td>Satın alma kayıtları</td><td>Apple. Gelir raporu için RevenueCat’i kullanabiliriz</td><td>Satın aldıklarını açmak ve geri yüklemek</td></tr>
@@ -57,7 +61,7 @@
   <p>Kişiselleştirilmemiş reklamlarda da Google; IP adresini, cihaz bilgisini ve bir cihaz tanımlayıcısını reklamı göstermek, kaç kez gösterildiğini saymak ve sahteciliği önlemek için işleyebilir. Avrupa Ekonomik Alanı ve Birleşik Krallık gibi gereken yerlerde reklamdan önce rızan sorulur. Seçimini Ayarlar › Reklam gizliliği seçenekleri’nden değiştirebilirsin; bu satır yalnızca gerektiği ülkelerde görünür. <a href="https://policies.google.com/technologies/partner-sites">Google’ın verileri nasıl kullandığı</a>.</p>
 
   <h2>3. Online oyun</h2>
-  <p>Online maçta Game Center adın, karakterin, hareketlerin ve hazır sözlerin, Apple’ın Game Center altyapısıyla rakibine iletilir. Puanların Apple’ın lider tablolarına gider. Lig ve turnuvada diğer oyuncular adını, karakterini, ligini, puanını ve sonuçlarını görür.</p>
+  <p>Online maçta Game Center adın, karakterin, hareketlerin ve hazır sözlerin, Apple’ın Game Center altyapısıyla rakibine iletilir. Puanların Apple’ın lider tablolarına gider. Lig ve turnuvada diğer oyuncular adını, avatarını, karakterini, ligini, puanını, sonuçlarını, takip bilgilerini ve varsa Padel Club çıkartmanı görür. Oyuncular seni adınla arayabilir; engellediğin oyuncu profilini göremez.</p>
 
   <h2>4. Görüntülü görüşme ve kamera</h2>
   <p>Görüntülü görüşme yalnızca Game Center’dan davet edilen bir arkadaşla yapılan bire bir maçta ve ikiniz de kabul ederseniz açılır. Kameran o zaman çalışır; mikrofonun hiç kullanılmaz, ses iletilmez. Görüntü iki cihaz arasında şifreli olarak doğrudan gider; sunucumuzdan geçmez ve kaydedilmez. Bağlantıyı kurabilmek için IP adresin arkadaşının cihazına ve Google’ın bağlantı sunucusuna görünür. Kamera iznini iPhone’unun Ayarlar’ından dilediğin an kaldırabilirsin.</p>
@@ -84,7 +88,7 @@
   </table>
 
   <h2>9. Verilerini silmek</h2>
-  <p>Oyunda Ayarlar › İlerlememi sıfırla’ya bas. Cihazındaki ve iCloud’undaki ilerlemen; sunucumuzdaki oyuncu profilin, haftalık puanların, turnuvadaki yerin, yazışmaların, engel listen ve yaptığın şikâyetler silinir. Satın aldıkların kalır; Game Center puanlarını Apple yönetir.</p>
+  <p>Oyunda Ayarlar › İlerlememi sıfırla’ya bas. Cihazındaki ve iCloud’undaki ilerlemen; sunucumuzdaki oyuncu profilin, haftalık puanların, turnuvadaki yerin, yazışmaların, avatarın, takip listelerin, hediyelerin, engel listen ve yaptığın şikâyetler silinir. Satın aldıkların kalır; Game Center puanlarını Apple yönetir.</p>
   <p>Hakkında başkalarının yaptığı şikâyetler, oyuncu güvenliği için saklanabilir. Game Center girişinden oluşan hesap numaranın da silinmesini istersen <a href="mailto:destek@votyapps.com">destek@votyapps.com</a> adresine oyundaki adınla yaz. Oyunu yalnızca telefondan silmek, sunucudaki verileri silmez.</p>
 
   <h2>10. Kimlerle paylaşıyoruz, veri nereye gidiyor</h2>
