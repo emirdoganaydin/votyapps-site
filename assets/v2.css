@@ -159,3 +159,18 @@ body.v2 { background: #ffffff; color: #0b1b45; }
 
 .soon a.pill { text-decoration: none; }
 .soon a.pill:hover { background: #fff; }
+
+/* Üç oyunlu kart düzeni */
+@media (min-width: 1000px) {
+  .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tiles.three .tile { display: flex; flex-direction: column; }
+  .tiles.three .tile-body { flex: 1; grid-template-columns: 60px minmax(0, 1fr); align-content: start; }
+  .tiles.three .tag { grid-column: 1 / -1; justify-self: start; }
+}
+
+/* Görseli sağda duran kapak: sol kenarı zemine erir, karakterler yazının altında kalmaz */
+@media (min-width: 701px) {
+  .right-art { background-color: #0b1b45; background-size: 78% auto; background-position: right top; }
+  .right-art::before { background: linear-gradient(180deg, rgba(11,27,69,0) 27vw, #0b1b45 42vw); }
+  .right-art::after { background: linear-gradient(90deg, #0b1b45 22%, rgba(11,27,69,.72) 32%, rgba(11,27,69,.15) 44%, rgba(11,27,69,0) 52%); }
+}
